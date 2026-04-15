@@ -1,0 +1,13 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '4010';
+process.env.API_PREFIX = '/api/v1';
+process.env.DB_HOST = process.env.DB_HOST ?? '127.0.0.1';
+process.env.DB_PORT = process.env.DB_PORT ?? '3306';
+process.env.DB_USER = process.env.DB_USER ?? 'root';
+process.env.DB_PASSWORD = process.env.DB_PASSWORD ?? '';
+process.env.DB_NAME = process.env.DB_NAME ?? 'jewellery_db';
+process.env.DB_CONNECTION_LIMIT = process.env.DB_CONNECTION_LIMIT ?? '5';
+process.env.JWT_ACCESS_SECRET = process.env.JWT_ACCESS_SECRET ?? 'test_access_secret_123456';
+process.env.JWT_REFRESH_SECRET = process.env.JWT_REFRESH_SECRET ?? 'test_refresh_secret_123456';
+process.env.JWT_ACCESS_EXPIRES_IN = process.env.JWT_ACCESS_EXPIRES_IN ?? '15m';
+process.env.JWT_REFRESH_EXPIRES_IN = process.env.JWT_REFRESH_EXPIRES_IN ?? '7d';
